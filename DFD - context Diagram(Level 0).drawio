@@ -1,0 +1,63 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="‫الصفحة-1‬" id="zIrCqRTx2j7qU73tVTRd">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2mhK1rAl1Y0W1jp_OCo5-4" edge="1" parent="1" source="d-aRZ1ZbiKlhsewXXbiN-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="2mhK1rAl1Y0W1jp_OCo5-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="2mhK1rAl1Y0W1jp_OCo5-7" edge="1" parent="1" source="d-aRZ1ZbiKlhsewXXbiN-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="2mhK1rAl1Y0W1jp_OCo5-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d-aRZ1ZbiKlhsewXXbiN-1" parent="1" style="html=1;dashed=0;whiteSpace=wrap;fillColor=#647687;fontColor=#ffffff;strokeColor=#314354;align=center;fontSize=20;labelBorderColor=none;fontFamily=Times New Roman;" value="&lt;b&gt;0&lt;/b&gt;&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;div&gt;&lt;b&gt;Staff Training&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;Management System&lt;/b&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="280" x="280" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="npF8HJq0R2zxhfHDwXVP-3" parent="1" style="html=1;dashed=0;whiteSpace=wrap;fillColor=#1ba1e2;fontColor=light-dark(#FFFFFF,#000099);strokeColor=#006EAF;fontSize=20;fontFamily=Times New Roman;" value="Administrator" vertex="1">
+          <mxGeometry height="70" width="200" x="320" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="npF8HJq0R2zxhfHDwXVP-12" edge="1" parent="1" source="d-aRZ1ZbiKlhsewXXbiN-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0.846;entryY=0.983;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="npF8HJq0R2zxhfHDwXVP-3">
+          <mxGeometry relative="1" x="-0.0079" as="geometry" />
+        </mxCell>
+        <mxCell id="npF8HJq0R2zxhfHDwXVP-13" edge="1" parent="1" source="npF8HJq0R2zxhfHDwXVP-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.324;entryY=-0.013;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="d-aRZ1ZbiKlhsewXXbiN-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="npF8HJq0R2zxhfHDwXVP-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;direction=west;fillColor=light-dark(#F5F5F5,#FFFFFF);fontColor=light-dark(#333333,#000000);strokeColor=#666666;fontFamily=Garamond;fontSize=16;" value="Employee &amp;amp; Course&lt;div&gt;&lt;/div&gt;&lt;div&gt;Details&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="160" x="260" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="2mhK1rAl1Y0W1jp_OCo5-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;direction=west;fontFamily=Garamond;fontSize=16;fontColor=light-dark(#000000,#000000);fillColor=light-dark(#FFFFFF,#FFFFFF);" value="Report &amp;amp; Records" vertex="1">
+          <mxGeometry height="60" width="150" x="455" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="2mhK1rAl1Y0W1jp_OCo5-3" edge="1" parent="1" source="2mhK1rAl1Y0W1jp_OCo5-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=classic;endFill=1;entryX=0.053;entryY=1.027;entryDx=0;entryDy=0;entryPerimeter=0;" target="d-aRZ1ZbiKlhsewXXbiN-1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="60" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2mhK1rAl1Y0W1jp_OCo5-2" parent="1" style="html=1;dashed=0;whiteSpace=wrap;fillColor=#1ba1e2;fontColor=light-dark(#FFFFFF,#000099);strokeColor=#006EAF;fontFamily=Times New Roman;fontSize=20;" value="Instructor" vertex="1">
+          <mxGeometry height="80" width="200" x="10" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="2mhK1rAl1Y0W1jp_OCo5-5" parent="1" style="html=1;dashed=0;whiteSpace=wrap;fillColor=#1ba1e2;fontColor=light-dark(#FFFFFF,#000099);strokeColor=#006EAF;fontFamily=Times New Roman;fontSize=20;" value="Employee" vertex="1">
+          <mxGeometry height="80" width="200" x="620" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="2mhK1rAl1Y0W1jp_OCo5-6" edge="1" parent="1" source="2mhK1rAl1Y0W1jp_OCo5-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0.91;entryY=1.04;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="d-aRZ1ZbiKlhsewXXbiN-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="2mhK1rAl1Y0W1jp_OCo5-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontFamily=Garamond;fontSize=16;fontColor=light-dark(#000000,#000000);fillColor=light-dark(#FFFFFF,#FFFFFF);" value="Registration&lt;div&gt;Request&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="160" x="600" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="2mhK1rAl1Y0W1jp_OCo5-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=light-dark(#FFFFFF,#FFFFFF);fontFamily=Garamond;fontSize=16;fontColor=light-dark(#000000,#000000);" value="Cours Info &amp;amp;&lt;div&gt;Notifications&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="145" x="455" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="2mhK1rAl1Y0W1jp_OCo5-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontFamily=Garamond;fontSize=16;fontColor=light-dark(#000000,#000000);fillColor=light-dark(#FFFFFF,#FFFFFF);" value="Attendance &amp;amp;&amp;nbsp;&lt;div&gt;Training Results&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="175" x="65" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="2mhK1rAl1Y0W1jp_OCo5-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=light-dark(#FFFFFF,#FFFFFF);fontFamily=Garamond;fontSize=16;fontColor=light-dark(#000000,#000000);" value="Assigned Courses &amp;amp;&lt;div&gt;Lists&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="150" x="220" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="2mhK1rAl1Y0W1jp_OCo5-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;fontSize=25;" value="DFD - Context Diagram (Level 0)" vertex="1">
+          <mxGeometry height="40" width="410" x="410" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
